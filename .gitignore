@@ -1,0 +1,12 @@
+# Maven
+target/
+pom.xml.versionsBackup
+
+# Logs
+logs/
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
